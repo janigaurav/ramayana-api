@@ -1,6 +1,6 @@
 # Ramayana API (रामायणम् API)
 
-[![GitHub Pages](https://img.shields.io/badge/Hosted%20on-GitHub%20Pages-blue?style=flat-square&logo=github)](https://bitwisebro.github.io/ramayana-api/)
+[![GitHub Pages](https://img.shields.io/badge/Hosted%20on-GitHub%20Pages-blue?style=flat-square&logo=github)](https://janigaurav.github.io/ramayana-api/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg?style=flat-square)](LICENSE)
 [![Verses](https://img.shields.io/badge/Verses-23%2C334%20(Dataset)-orange?style=flat-square)](#)
 [![Chapters](https://img.shields.io/badge/Sargas-645-yellow?style=flat-square)](#)
@@ -26,7 +26,7 @@
 
 ### Base URL
 ```
-https://bitwisebro.github.io/ramayana-api/
+https://janigaurav.github.io/ramayana-api/
 ```
 
 | Method | Endpoint | Description |
@@ -45,7 +45,7 @@ https://bitwisebro.github.io/ramayana-api/
 
 ```bash
 # Bala Kanda, Chapter 1, Verse 1
-curl -s https://bitwisebro.github.io/ramayana-api/slok/1/1/1.json
+curl -s https://janigaurav.github.io/ramayana-api/slok/1/1/1.json
 ```
 
 **Response:**
@@ -69,7 +69,7 @@ curl -s https://bitwisebro.github.io/ramayana-api/slok/1/1/1.json
 ### 2. JavaScript / TypeScript (fetch)
 
 ```javascript
-const res = await fetch('https://bitwisebro.github.io/ramayana-api/slok/5/1/1.json');
+const res = await fetch('https://janigaurav.github.io/ramayana-api/slok/5/1/1.json');
 const verse = await res.json();
 console.log(verse.sloka);
 console.log(verse.translations.english);
@@ -80,7 +80,7 @@ console.log(verse.translations.english);
 ```python
 import requests
 
-url = "https://bitwisebro.github.io/ramayana-api/slok/1/1/1.json"
+url = "https://janigaurav.github.io/ramayana-api/slok/1/1/1.json"
 data = requests.get(url).json()
 
 print(data["sloka"])
@@ -127,12 +127,12 @@ Then visit `http://localhost:8000` to open the interactive playground.
 
 ## 🚀 Deploying to GitHub Pages
 
-1. Push this project to `https://github.com/bitwisebro/ramayana-api`:
+1. Push this project to `https://github.com/janigaurav/ramayana-api`:
    ```bash
    git add .
    git commit -m "feat: complete Valmiki Ramayana static API & documentation"
    git branch -M main
-   git remote add origin https://github.com/bitwisebro/ramayana-api.git
+   git remote add origin https://github.com/janigaurav/ramayana-api.git
    git push -u origin main
    ```
 3. In your GitHub repository settings, go to **Settings &rarr; Pages**:
