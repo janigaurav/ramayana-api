@@ -19,7 +19,7 @@ def main():
     print("=" * 60)
 
     # 1. Kandas
-    kandas = test_endpoint("All Kandas", "https://bitwisebro.github.io/ramayana-api/kandas.json")
+    kandas = test_endpoint("All Kandas", "https://janigaurav.github.io/ramayana-api/kandas.json")
     if kandas:
         print(f"Total Kandas returned: {len(kandas)}")
         for k in kandas:
@@ -27,19 +27,19 @@ def main():
 
     # 2. Sargas in Bala Kanda
     print("-" * 60)
-    sargas = test_endpoint("Bala Kanda Sargas", "https://bitwisebro.github.io/ramayana-api/kanda/1/sargas.json")
+    sargas = test_endpoint("Bala Kanda Sargas", "https://janigaurav.github.io/ramayana-api/kanda/1/sargas.json")
     if sargas:
         print(f"Total Sargas in Bala Kanda: {len(sargas)}")
 
     # 3. Chapter 1 in Bala Kanda
     print("-" * 60)
-    ch1 = test_endpoint("Bala Kanda Chapter 1", "https://bitwisebro.github.io/ramayana-api/kanda/1/sarga/1.json")
+    ch1 = test_endpoint("Bala Kanda Chapter 1", "https://janigaurav.github.io/ramayana-api/kanda/1/sarga/1.json")
     if ch1:
         print(f"Chapter 1 Verses count: {ch1['verses_count']}")
 
     # 4. Verse 1-1-1
     print("-" * 60)
-    v1 = test_endpoint("Verse 1-1-1", "https://bitwisebro.github.io/ramayana-api/slok/1/1/1.json")
+    v1 = test_endpoint("Verse 1-1-1", "https://janigaurav.github.io/ramayana-api/slok/1/1/1.json")
     if v1:
         print(f"  Kanda: {v1['kanda_name']} ({v1['kanda_name_sanskrit']})")
         print(f"  Sarga: {v1['sarga']}, Verse: {v1['verse']}")
@@ -49,7 +49,7 @@ def main():
 
     # 5. Sundara Kanda Verse 5-1-1 (Hanuman leaping towards Lanka)
     print("-" * 60)
-    v5 = test_endpoint("Sundara Kanda Verse 5-1-1", "https://bitwisebro.github.io/ramayana-api/slok/5/1/1.json")
+    v5 = test_endpoint("Sundara Kanda Verse 5-1-1", "https://janigaurav.github.io/ramayana-api/slok/5/1/1.json")
     if v5:
         print(f"  Kanda: {v5['kanda_name']} ({v5['kanda_name_sanskrit']})")
         print(f"  Sarga: {v5['sarga']}, Verse: {v5['verse']}")

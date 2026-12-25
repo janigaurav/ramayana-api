@@ -66,7 +66,7 @@
         <a href="#endpoints" class="text-sm text-slate-400 hover:text-slate-100 transition-colors">Endpoints</a>
         <a href="#playground" class="text-sm text-slate-400 hover:text-slate-100 transition-colors">Playground</a>
         <a href="#examples" class="text-sm text-slate-400 hover:text-slate-100 transition-colors">Code Examples</a>
-        <a href="https://github.com/bitwisebro/ramayana-api" target="_blank" rel="noopener noreferrer" class="flex items-center space-x-2 text-xs font-semibold bg-slate-800 hover:bg-slate-700 text-slate-200 px-3.5 py-1.5 rounded-lg border border-slate-700 transition">
+        <a href="https://github.com/janigaurav/ramayana-api" target="_blank" rel="noopener noreferrer" class="flex items-center space-x-2 text-xs font-semibold bg-slate-800 hover:bg-slate-700 text-slate-200 px-3.5 py-1.5 rounded-lg border border-slate-700 transition">
           <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
           <span>GitHub</span>
         </a>
@@ -274,7 +274,7 @@
             <span>JavaScript (Browser / Node.js)</span>
             <button onclick="copySnippet('jsSnippet')" class="text-slate-400 hover:text-white transition">Copy</button>
           </div>
-          <pre id="jsSnippet" class="p-4 text-xs font-mono text-slate-300 overflow-x-auto custom-scrollbar"><code>const url = 'https://bitwisebro.github.io/ramayana-api/slok/1/1/1.json';
+          <pre id="jsSnippet" class="p-4 text-xs font-mono text-slate-300 overflow-x-auto custom-scrollbar"><code>const url = 'https://janigaurav.github.io/ramayana-api/slok/1/1/1.json';
 
 fetch(url)
   .then(res => res.json())
@@ -293,7 +293,7 @@ fetch(url)
           </div>
           <pre id="pySnippet" class="p-4 text-xs font-mono text-slate-300 overflow-x-auto custom-scrollbar"><code>import requests
 
-url = "https://bitwisebro.github.io/ramayana-api/slok/1/1/1.json"
+url = "https://janigaurav.github.io/ramayana-api/slok/1/1/1.json"
 response = requests.get(url)
 data = response.json()
 
@@ -307,7 +307,7 @@ print(data["translations"]["english"])</code></pre>
             <span>cURL</span>
             <button onclick="copySnippet('curlSnippet')" class="text-slate-400 hover:text-white transition">Copy</button>
           </div>
-          <pre id="curlSnippet" class="p-4 text-xs font-mono text-slate-300 overflow-x-auto custom-scrollbar"><code>curl -s https://bitwisebro.github.io/ramayana-api/slok/1/1/1.json | jq .</code></pre>
+          <pre id="curlSnippet" class="p-4 text-xs font-mono text-slate-300 overflow-x-auto custom-scrollbar"><code>curl -s https://janigaurav.github.io/ramayana-api/slok/1/1/1.json | jq .</code></pre>
         </div>
 
         <!-- Flutter / Dart -->
@@ -319,7 +319,7 @@ print(data["translations"]["english"])</code></pre>
           <pre id="dartSnippet" class="p-4 text-xs font-mono text-slate-300 overflow-x-auto custom-scrollbar"><code>import 'dart:convert';
 import 'package:http/http.dart' as http;
 
-final uri = Uri.parse('https://bitwisebro.github.io/ramayana-api/slok/1/1/1.json');
+final uri = Uri.parse('https://janigaurav.github.io/ramayana-api/slok/1/1/1.json');
 final res = await http.get(uri);
 final data = jsonDecode(res.body);
 print(data['sloka']);</code></pre>
